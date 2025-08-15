@@ -1,0 +1,19 @@
+css{
+    background-color: aquamarine;
+}
+
+.title{
+    color: blue;
+}
+#mensaje{
+    color: purple;
+    font-weight: bold;
+    margin-top: 10px;
+}
+h1{
+    position: relative;
+    top: 50px;
+    left: 600px;
+
+
+}
